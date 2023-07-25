@@ -1,6 +1,7 @@
 Welcome to the project wiki!
 
-# File Address : activities/Auth/Auth.php
+# responsible for user authentication and registration Page
+File Address : activities/Auth/Auth.php
 The following is the content of the Auth.php file:
 
 The file contains a PHP class named "Auth" which is responsible for user authentication and registration functionalities. The class has several methods including "redirect", "redirectBack", "hash", "random", "activationMessage", "forgotMessage", "sendMail", "register", "RegisterStore", "activation", "login", "checkLogin", "checkAdmin", "logOut", "forGot", "forgotRequest", and "resetPasswordView".
