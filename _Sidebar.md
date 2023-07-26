@@ -1,4 +1,4 @@
-* index.php 
-* * activities
-* * * Auth
-* * * Auth.php
+index
+- activities
+  - Auth
+    - Auth.php
